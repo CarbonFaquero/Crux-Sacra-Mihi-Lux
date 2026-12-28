@@ -1,0 +1,21 @@
+{
+  "name": "Cruz de San Benito",
+  "short_name": "San Benito",
+  "description": "Espiritualidad, significado y oraciones de la Medalla de San Benito.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#1a1a1a",
+  "icons": [
+    {
+      "src": "icono-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
