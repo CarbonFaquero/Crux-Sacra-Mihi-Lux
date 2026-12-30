@@ -10,32 +10,32 @@ const significados = {
   PAX: {
     titulo: 'PAX',
     latin: 'Pax (Paz)',
-    desc: 'Es el lema de la Orden Benedictina. Representa la paz de Cristo que el creyente busca mantener en medio de las pruebas y tentaciones.'
+    desc: 'Lema de la Orden Benedictina. Representa la paz de Cristo que el creyente busca mantener en medio de las pruebas y tentaciones.'
   },
   CSPB: {
     titulo: 'C. S. P. B.',
     latin: 'Crux Sancti Patris Benedicti',
-    desc: 'Cruz del Santo Padre Benito. Se ubica en las cuatro esquinas interiores alrededor de la cruz principal.'
+    desc: 'Cruz del Santo Padre Benito.'
   },
   CSSML: {
     titulo: 'C. S. S. M. L.',
     latin: 'Crux Sacra Sit Mihi Lux',
-    desc: 'Que la Santa Cruz sea mi luz. Recorre el palo vertical de la cruz.'
+    desc: 'Que la Santa Cruz sea mi luz.'
   },
   NDSMD: {
     titulo: 'N. D. S. M. D.',
     latin: 'Non Draco Sit Mihi Dux',
-    desc: 'Que el demonio (dragón) no sea mi guía. Recorre el brazo horizontal de la cruz.'
+    desc: 'Que el dragón no sea mi guía.'
   },
   VRSNSMV: {
     titulo: 'V. R. S. N. S. M. V.',
     latin: 'Vade Retro Satana! Nunquam Suade Mihi Vana',
-    desc: '¡Aléjate, Satanás! Nunca me aconsejes cosas vanas. Recorre el borde derecho de la medalla.'
+    desc: '¡Retrocede, Satanás! No me aconsejes cosas vanas.'
   },
   SMQLIVB: {
     titulo: 'S. M. Q. L. I. V. B.',
     latin: 'Sunt Mala Quae Libas. Ipse Venena Bibas',
-    desc: 'Es malo lo que me ofreces. Bebe tú mismo tu propio veneno. Cierra la oración en el borde izquierdo.'
+    desc: 'Es malo lo que me ofreces. Bebe tú mismo tu propio veneno.'
   }
 };
 
@@ -73,11 +73,11 @@ btnFlip.addEventListener('click', () => {
       'Nacido en Nursia, Italia, se retiró muy joven a una cueva en Subiaco para dedicarse a la oración y al silencio. Más tarde fundó el monasterio de Montecassino y escribió la famosa "Regla de San Benito", resumida en el lema Ora et Labora (reza y trabaja). Su vida se caracterizó por la humildad, la hospitalidad y una profunda fe frente a la adversidad.'
     );
   } else {
-    btnFlipText.textContent = 'Ver a San Benito';
+    btnFlipText.textContent = 'San Benito';
     actualizarPanel(
       'Tocá las letras de la medalla',
       '',
-      'Presioná directamente sobre las letras de la cruz o el borde para conocer su significado en latín y español.'
+      'Presioná las letras para conocer su significado.'
     );
   }
 });
@@ -144,7 +144,7 @@ document.querySelectorAll('.tab-btn').forEach(btn => {
   });
 });
 
-// 9. Lista de oraciones (agregá acá todas las que quieras)
+// 9. Lista de oraciones
 const oraciones = [
   {
     titulo: 'Oración de la Medalla',
